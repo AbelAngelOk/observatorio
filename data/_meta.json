@@ -1,5 +1,5 @@
 {
-  "ultima_ingesta_ok": "2026-12-03T10:52:25.523107+00:00",
+  "ultima_ingesta_ok": "2026-12-04T17:35:07.131657+00:00",
   "pipelines": [
     {
       "pipeline": "cartera",
@@ -9,7 +9,7 @@
     },
     {
       "pipeline": "cotizaciones",
-      "inicio": "2026-12-03T10:52:18.156181+00:00",
+      "inicio": "2026-12-04T17:34:58.765275+00:00",
       "estado": "ok",
       "filas_nuevas": 1
     },
@@ -33,7 +33,7 @@
     },
     {
       "pipeline": "fiscal",
-      "inicio": "2026-12-03T10:52:21.831748+00:00",
+      "inicio": "2026-12-04T17:35:03.268311+00:00",
       "estado": "ok",
       "filas_nuevas": 0
     },
@@ -45,19 +45,19 @@
     },
     {
       "pipeline": "recaudacion",
-      "inicio": "2026-12-03T10:52:25.523107+00:00",
+      "inicio": "2026-12-04T17:35:07.131657+00:00",
       "estado": "ok",
       "filas_nuevas": 0
     },
     {
       "pipeline": "reservas",
-      "inicio": "2026-12-03T10:52:08.551858+00:00",
+      "inicio": "2026-12-04T17:34:47.726098+00:00",
       "estado": "ok",
       "filas_nuevas": 0
     },
     {
       "pipeline": "sector_externo",
-      "inicio": "2026-12-03T10:52:18.171920+00:00",
+      "inicio": "2026-12-04T17:34:58.776907+00:00",
       "estado": "ok",
       "filas_nuevas": 0
     }
